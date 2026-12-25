@@ -60,9 +60,9 @@ footer{max-width:1400px;margin:24px auto 0;font-size:12px;color:var(--mut);line-
 kbd{font-family:"IBM Plex Mono",monospace;border:1px solid var(--line);padding:0 4px;font-size:11px}
 @media (prefers-reduced-motion: no-preference){tr.row td{transition:background .12s}}
 </style>
-</head><body data-generated="1798191234"><header>
+</head><body data-generated="1798191848"><header>
 <h1>Juice Board — Kalshi ↔ Polymarket, priced the way a Kelly gambler prices it</h1>
-<p class="sub">Every row is one event listed on both venues, certified by hand as settling on the same fact. Edge is after both venues' vig, at the size the quoted price actually holds. Nothing here says a fill would happen — these are passive books read every ~28 s; a gap shorter than that is invisible.</p>
+<p class="sub">Every row is one event listed on both venues, certified by hand as settling on the same fact. Edge is after both venues' vig, at the size the quoted price actually holds. Nothing here says a fill would happen — these are passive books read every ~29 s; a gap shorter than that is invisible.</p>
 </header>
 <section class="strip" aria-label="verdict counts">
 <div><div class="k">Live edge</div><div class="v">0<small> pairs</small></div></div>
@@ -70,14 +70,14 @@ kbd{font-family:"IBM Plex Mono",monospace;border:1px solid var(--line);padding:0
 <div><div class="k">Dust</div><div class="v">1<small> &lt; $1 on the screen</small></div></div>
 <div><div class="k">Thin</div><div class="v">1<small> no two-sided quote at min size</small></div></div>
 <div><div class="k">No edge</div><div class="v">10<small> vig eats the gap</small></div></div>
-<div title="counted over the rows the board read; the record keeps only about its newest 50,000 rows, so these are not running totals"><div class="k">Scans in window</div><div class="v">3333<small> · 46652 rows since 2026-12-23 18:04 CST</small></div></div>
+<div title="counted over the rows the board read; the record keeps only about its newest 50,000 rows, so these are not running totals"><div class="k">Scans in window</div><div class="v">3333<small> · 46652 rows since 2026-12-23 18:14 CST</small></div></div>
 <div><div class="k">Last scan</div><div class="v"><span id="age">—</span><small> ago</small></div></div>
 </section>
 <section class="strip" aria-label="paper fill record (simulated)">
-<div><div class="k">Paper fill record · simulated</div><div class="v">46,652<small> rows replayed · 14 pairs · run 2026-12-25 03:33 CST</small></div>
-<div class="res">A decision is any recorded observation where the best level on each book, for at least the minimum size, sums to under $1 after both venues' fees, sized to the thinner level and capped at 500 contracts. It fills only against the first book recorded ≥ 20 s later, at or under its limit, up to the size still showing (none at all if no book was recorded within three scan gaps); the Polymarket leg is taken first and the Kalshi leg sized to it; fills consume depth, and a price level never yields more than the most it was ever seen to hold; an unhedged Polymarket leg is closed at its next bid. Counts are a replay of the rows recorded from 2026-12-23 18:04 CST to 2026-12-25 03:33 CST, run 2026-12-25 03:33 CST; the record keeps only about its newest 50,000 rows, so this is a moving window, not a running total. The Polymarket leg here is polymarket.com, which refuses trading from the United States (see the fee sheet); the US-tradable venue, Polymarket US, is a separate exchange not yet in this record. Replayed against recorded books; nothing was sent.</div></div>
-<div><div class="k">Short-dated (settle ≤ 14 d)</div><div class="v">—<small> no rows in this replay (2026-12-23 18:04 CST to 2026-12-25 03:33 CST)</small></div></div>
-<div><div class="k">Long-dated (2028 and later)</div><div class="v">88%<small> filled ≥ 20 s later (i.e. by the next recorded book; the median gap between books is ~28 s) · 100% against the book it saw</small></div><div class="res">213 decisions on 3 of 14 pairs · 85,422 of 97,177 contracts · legged 0 · net $140.03 · ≈ $85,282 locked to settlement (0.16% in total, not per year)</div></div>
+<div><div class="k">Paper fill record · simulated</div><div class="v">46,643<small> rows replayed · 14 pairs · run 2026-12-25 03:44 CST</small></div>
+<div class="res">A decision is any recorded observation where the best level on each book, for at least the minimum size, sums to under $1 after both venues' fees, sized to the thinner level and capped at 500 contracts. It fills only against the first book recorded ≥ 20 s later, at or under its limit, up to the size still showing (none at all if no book was recorded within three scan gaps); the Polymarket leg is taken first and the Kalshi leg sized to it; fills consume depth, and a price level never yields more than the most it was ever seen to hold; an unhedged Polymarket leg is closed at its next bid. Counts are a replay of the rows recorded from 2026-12-23 18:13 CST to 2026-12-25 03:43 CST, run 2026-12-25 03:44 CST; the record keeps only about its newest 50,000 rows, so this is a moving window, not a running total. The Polymarket leg here is polymarket.com, which refuses trading from the United States (see the fee sheet); the US-tradable venue, Polymarket US, is a separate exchange not yet in this record. Replayed against recorded books; nothing was sent.</div></div>
+<div><div class="k">Short-dated (settle ≤ 14 d)</div><div class="v">—<small> no rows in this replay (2026-12-23 18:13 CST to 2026-12-25 03:43 CST)</small></div></div>
+<div><div class="k">Long-dated (2028 and later)</div><div class="v">88%<small> filled ≥ 20 s later (i.e. by the next recorded book; the median gap between books is ~29 s) · 100% against the book it saw</small></div><div class="res">212 decisions on 3 of 14 pairs · 85,422 of 96,538 contracts · legged 0 · net $139.64 · ≈ $85,283 locked to settlement (0.16% in total, not per year)</div></div>
 </section>
 <div class="controls">
 <label>Experiment <select id="f-exp"><option value="all">all</option><option value="short">short-dated (≤14 d)</option><option value="long">long-dated (2028 and later)</option></select></label>
@@ -85,7 +85,7 @@ kbd{font-family:"IBM Plex Mono",monospace;border:1px solid var(--line);padding:0
 <label>Find <input id="f-q" type="search" placeholder="verdict, pair number, horizon" title="also from the address bar: ?q=dust or #q=carry"></label>
 <span class="mono"><span id="shown">14</span> shown · click a row for the waterfall and the reasoning · click a column to sort</span>
 </div>
-<div class="legend"><span><i style="background:var(--gross)"></i>gross cost</span><span><i style="background:var(--vig)"></i>Kalshi vig</span><span><i style="background:var(--vig);opacity:.7"></i>Polymarket vig</span><span><i style="background:var(--edge)"></i>net edge</span><span><i style="background:var(--carry)"></i>carry</span><span><i style="background:linear-gradient(90deg,var(--depthlo),var(--depthhi))"></i>depth: darker = more contracts at the quoted price (log scale, max 118853)</span></div>
+<div class="legend"><span><i style="background:var(--gross)"></i>gross cost</span><span><i style="background:var(--vig)"></i>Kalshi vig</span><span><i style="background:var(--vig);opacity:.7"></i>Polymarket vig</span><span><i style="background:var(--edge)"></i>net edge</span><span><i style="background:var(--carry)"></i>carry</span><span><i style="background:linear-gradient(90deg,var(--depthlo),var(--depthhi))"></i>depth: darker = more contracts at the quoted price (log scale, max 118803)</span></div>
 <div class="wrap"><table>
 <thead><tr>
 <th class="l" data-k="rank">#</th><th class="l" data-k="verdict">Verdict</th><th class="l" data-k="pair">Pair</th>
@@ -142,13 +142,13 @@ kbd{font-family:"IBM Plex Mono",monospace;border:1px solid var(--line);padding:0
 <div><h4>Settlement residual (why the two legs might not cancel)</h4><p class="res">certification note withheld on the public board</p><p class="res">rule-text hash withheld</p></div>
 <div><h4>Reasoning, from the numbers</h4><p class="reason">Buy NO on Kalshi at 0.993 and YES on Polymarket at 0.006: gross 0.9990 per $1 payout, a +0.10¢ gap before vig. Kalshi vig 0.05¢ (0.07·M·P(1−P), rounded up to the cent), Polymarket vig 0.02¢ (rate 0.04). Net +0.03¢/contract. Priced at the executable size, 20 contracts, the end of the first run of sizes under $1, counting up from the minimum order (larger sizes can be under $1 again; the count stops at 500 or where a book runs out): $0.01 of edge is on the screen. Capital is locked (settles in more than a month) → about +0%/yr.</p></div>
 </div></td></tr>
-<tr class="row" tabindex="0" aria-expanded="false" data-rank="4" data-verdict="NO EDGE" data-pair="pair-04" data-title="Pair 04 ↔ long-dated · settles in more than a month" data-exp="long" data-net="-0.2357" data-gross="0.0000" data-kvig="0.2000" data-pvig="0.0357" data-depth="1173" data-edge="-0.0118" data-days="" data-ann="0.0000" data-pstar="" data-persist="0.00">
+<tr class="row" tabindex="0" aria-expanded="false" data-rank="4" data-verdict="NO EDGE" data-pair="pair-04" data-title="Pair 04 ↔ long-dated · settles in more than a month" data-exp="long" data-net="-0.2357" data-gross="0.0000" data-kvig="0.2000" data-pvig="0.0357" data-depth="1123" data-edge="-0.0118" data-days="" data-ann="0.0000" data-pstar="" data-persist="0.00">
 <td class="l">4</td><td class="l"><span class="chip no">NO EDGE</span></td>
 <td class="l pair"><div><b>Pair 04</b></div><div style="color:var(--mut);font-size:12px">long-dated · settles in more than a month · YES = — · long</div><div class="hover" role="tooltip"><b>inferred reasoning · NO EDGE · the vig eats the gap</b>Buy NO on Kalshi at 0.991 and YES on Polymarket at 0.009: gross 1.0000 per $1 payout, a +0.00¢ gap before vig. Kalshi vig 0.20¢ (0.07·M·P(1−P), rounded up to the cent), Polymarket vig 0.04¢ (rate 0.04). Net -0.24¢/contract. Capital is locked (settles in more than a month) → about +0%/yr.</div></td>
 <td class="neg" title="net edge per contract after both venues' vig; hover the pair name for the full reasoning"><b>-0.24</b></td>
 <td>+0.00</td>
 <td>0.20</td><td>0.04</td>
-<td title="contracts the quoted price holds on the thinner leg; darker = more"><span class="depth deep" style="background:rgb(94,129,185)">1,173</span></td>
+<td title="contracts the quoted price holds on the thinner leg; darker = more"><span class="depth deep" style="background:rgb(94,129,185)">1,123</span></td>
 <td class="neg">$-0.01</td>
 <td>—</td><td class="">+0</td>
 <td title="if the two venues settle differently more often than this, the position loses (−50¢/contract assumed)">—</td>
@@ -278,13 +278,13 @@ kbd{font-family:"IBM Plex Mono",monospace;border:1px solid var(--line);padding:0
 <div><h4>Settlement residual (why the two legs might not cancel)</h4><p class="res">certification note withheld on the public board</p><p class="res">rule-text hash withheld</p></div>
 <div><h4>Reasoning, from the numbers</h4><p class="reason">Buy YES on Kalshi at 0.130 and NO on Polymarket at 0.866: gross 0.9960 per $1 payout, a +0.40¢ gap before vig. Kalshi vig 0.80¢ (0.07·M·P(1−P), rounded up to the cent), Polymarket vig 0.46¢ (rate 0.04). Net -0.86¢/contract. Capital is locked (settles in more than a month) → about +0%/yr.</p></div>
 </div></td></tr>
-<tr class="row" tabindex="0" aria-expanded="false" data-rank="12" data-verdict="NO EDGE" data-pair="pair-12" data-title="Pair 12 ↔ long-dated · settles in more than a month" data-exp="long" data-net="-0.9041" data-gross="1.2000" data-kvig="1.4000" data-pvig="0.7041" data-depth="32705" data-edge="-0.0452" data-days="" data-ann="0.0000" data-pstar="" data-persist="0.00">
+<tr class="row" tabindex="0" aria-expanded="false" data-rank="12" data-verdict="NO EDGE" data-pair="pair-12" data-title="Pair 12 ↔ long-dated · settles in more than a month" data-exp="long" data-net="-0.9041" data-gross="1.2000" data-kvig="1.4000" data-pvig="0.7041" data-depth="32695" data-edge="-0.0452" data-days="" data-ann="0.0000" data-pstar="" data-persist="0.00">
 <td class="l">12</td><td class="l"><span class="chip no">NO EDGE</span></td>
 <td class="l pair"><div><b>Pair 12</b></div><div style="color:var(--mut);font-size:12px">long-dated · settles in more than a month · YES = — · long</div><div class="hover" role="tooltip"><b>inferred reasoning · NO EDGE · the vig eats the gap</b>Buy NO on Kalshi at 0.760 and YES on Polymarket at 0.228: gross 0.9880 per $1 payout, a +1.20¢ gap before vig. Kalshi vig 1.40¢ (0.07·M·P(1−P), rounded up to the cent), Polymarket vig 0.70¢ (rate 0.04). Net -0.90¢/contract. Capital is locked (settles in more than a month) → about +0%/yr.</div></td>
 <td class="neg" title="net edge per contract after both venues' vig; hover the pair name for the full reasoning"><b>-0.90</b></td>
 <td>+1.20</td>
 <td>1.40</td><td>0.70</td>
-<td title="contracts the quoted price holds on the thinner leg; darker = more"><span class="depth deep" style="background:rgb(34,80,156)">32,705</span></td>
+<td title="contracts the quoted price holds on the thinner leg; darker = more"><span class="depth deep" style="background:rgb(34,80,156)">32,695</span></td>
 <td class="neg">$-0.05</td>
 <td>—</td><td class="">+0</td>
 <td title="if the two venues settle differently more often than this, the position loses (−50¢/contract assumed)">—</td>
@@ -295,13 +295,13 @@ kbd{font-family:"IBM Plex Mono",monospace;border:1px solid var(--line);padding:0
 <div><h4>Settlement residual (why the two legs might not cancel)</h4><p class="res">certification note withheld on the public board</p><p class="res">rule-text hash withheld</p></div>
 <div><h4>Reasoning, from the numbers</h4><p class="reason">Buy NO on Kalshi at 0.760 and YES on Polymarket at 0.228: gross 0.9880 per $1 payout, a +1.20¢ gap before vig. Kalshi vig 1.40¢ (0.07·M·P(1−P), rounded up to the cent), Polymarket vig 0.70¢ (rate 0.04). Net -0.90¢/contract. Capital is locked (settles in more than a month) → about +0%/yr.</p></div>
 </div></td></tr>
-<tr class="row" tabindex="0" aria-expanded="false" data-rank="13" data-verdict="NO EDGE" data-pair="pair-13" data-title="Pair 13 ↔ long-dated · settles in more than a month" data-exp="long" data-net="-1.6128" data-gross="-0.1000" data-kvig="1.0000" data-pvig="0.5128" data-depth="118853" data-edge="-0.0806" data-days="" data-ann="-1.0000" data-pstar="" data-persist="0.00">
+<tr class="row" tabindex="0" aria-expanded="false" data-rank="13" data-verdict="NO EDGE" data-pair="pair-13" data-title="Pair 13 ↔ long-dated · settles in more than a month" data-exp="long" data-net="-1.6128" data-gross="-0.1000" data-kvig="1.0000" data-pvig="0.5128" data-depth="118803" data-edge="-0.0806" data-days="" data-ann="-1.0000" data-pstar="" data-persist="0.00">
 <td class="l">13</td><td class="l"><span class="chip no">NO EDGE</span></td>
 <td class="l pair"><div><b>Pair 13</b></div><div style="color:var(--mut);font-size:12px">long-dated · settles in more than a month · YES = — · long</div><div class="hover" role="tooltip"><b>inferred reasoning · NO EDGE · the vig eats the gap</b>Buy NO on Kalshi at 0.850 and YES on Polymarket at 0.151: gross 1.0010 per $1 payout, a -0.10¢ gap before vig. Kalshi vig 1.00¢ (0.07·M·P(1−P), rounded up to the cent), Polymarket vig 0.51¢ (rate 0.04). Net -1.61¢/contract. Capital is locked (settles in more than a month) → about -1%/yr.</div></td>
 <td class="neg" title="net edge per contract after both venues' vig; hover the pair name for the full reasoning"><b>-1.61</b></td>
 <td>-0.10</td>
 <td>1.00</td><td>0.51</td>
-<td title="contracts the quoted price holds on the thinner leg; darker = more"><span class="depth deep" style="background:rgb(11,61,145)">118,853</span></td>
+<td title="contracts the quoted price holds on the thinner leg; darker = more"><span class="depth deep" style="background:rgb(11,61,145)">118,803</span></td>
 <td class="neg">$-0.08</td>
 <td>—</td><td class="">-1</td>
 <td title="if the two venues settle differently more often than this, the position loses (−50¢/contract assumed)">—</td>
@@ -331,7 +331,7 @@ kbd{font-family:"IBM Plex Mono",monospace;border:1px solid var(--line);padding:0
 </div></td></tr></tbody></table></div>
 <footer><p>Verdicts, in the order they are tested: <b>THIN</b> (no two-sided quote at q_min) · <b>NO EDGE</b> (net ≤ 0 after both vigs) · <b>DUST</b> (under $1 of edge at the quoted size) · <b>CARRY-NEGATIVE</b> (positive, but under 4%/yr on the capital it locks) · <b>LIVE EDGE</b>. Break-even P(diverge) assumes a −50¢/contract loss when the venues settle differently; it is the probability a careful person would compare against the residual note before calling anything an arb.</p>
 <p>Fees: Kalshi taker = round-up(M × 0.07 × C × P(1−P)) per the fee schedule effective 2026-07-07 (M read live per series); Polymarket = C × rate × p(1−p) with the rate read live per market. Sizes are what the best level holds on the thinner leg. Pre-registered before the first observation; sealed results and denominators on the track-record page.</p>
-<p class="mono">generated 2026-12-25 03:33:54 CST · arb-watch never trades · snapshot</p></footer>
+<p class="mono">generated 2026-12-25 03:44:07 CST · arb-watch never trades · snapshot</p></footer>
 <script>
 const rows=[...document.querySelectorAll('tr.row')];
 function toggle(tr){const d=tr.nextElementSibling;const open=!d.hidden;d.hidden=open;tr.setAttribute('aria-expanded',String(!open));}
